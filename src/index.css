@@ -1,24 +1,35 @@
-body { margin: 0; font-family: system-ui, sans-serif; background: #fffaf3; color: #222; }
-.header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 16px 24px; background: #c0392b; color: white; }
-.header nav { display: flex; gap: 16px; }
-.header a { color: white; text-decoration: none; }
-.header a.active { text-decoration: underline; }
-.contenu { max-width: 900px; margin: auto; padding: 24px; }
-.header { padding: 16px 24px; }
-.filtres { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
-.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
-.carte { background: white; border: 1px solid #eee; border-radius: 12px; padding: 16px; }
-.formulaire { display: flex; flex-direction: column; gap: 12px; max-width: 500px; }
-.formulaire input, .formulaire textarea, .formulaire select { padding: 8px; font: inherit; }
-.erreur { color: #c0392b; margin: 0; }
-.photo { width: 100%; height: 160px; object-fit: cover; border-radius: 8px; }
-.photo.grande { height: 320px; }
-.carte { transition: transform .2s, box-shadow .2s; }
-.carte:hover { transform: translateY(-4px); box-shadow: 0 8px 20px #0001; }
-button { background: #c0392b; color: white; border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
-button:disabled { background: #aaa; cursor: not-allowed; }
-.header nav { flex-wrap: wrap; align-items: center; }
-.photo { display: block; width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
-.photo.grande { height: 320px; }
-.carte { min-width: 0; overflow: hidden; }
-.carte img { display: block; width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
+:root { --rouge: #b83227; --olive: #5b7343; --creme: #fdf6ec; --texte: #2d2420; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: var(--creme); color: var(--texte); }
+h1, h2 { color: var(--rouge); }
+
+.header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding: 16px 32px; background: var(--rouge); color: white; }
+.header strong { font-size: 1.4rem; }
+.header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.header a { color: white; text-decoration: none; padding: 8px 14px; border-radius: 20px; }
+.header a.active, .header a:hover { background: white; color: var(--rouge); }
+.contenu { max-width: 1000px; margin: auto; padding: 32px 20px; }
+
+.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; margin-bottom: 40px; }
+.hero > div { flex: 1 1 320px; }
+.hero h1 { font-size: 2.6rem; line-height: 1.15; margin: 0 0 12px; }
+.hero img { flex: 1 1 320px; min-width: 0; height: 340px; object-fit: cover; border-radius: 24px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
+button, .bouton { background: var(--rouge); color: white; border: 2px solid var(--rouge); border-radius: 24px; padding: 10px 20px; font: inherit; text-decoration: none; cursor: pointer; }
+.bouton.secondaire { background: transparent; color: var(--olive); border-color: var(--olive); }
+button:disabled { background: #aaa; border-color: #aaa; cursor: not-allowed; }
+.header button { background: white; color: var(--rouge); }
+
+.filtres { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-bottom: 24px; }
+input, select, textarea { padding: 10px; border: 1px solid #ddcfc0; border-radius: 10px; font: inherit; background: white; }
+
+.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+.carte { min-width: 0; background: white; border-radius: 18px; padding: 18px; border-top: 4px solid var(--olive); box-shadow: 0 4px 14px #0000000d; transition: transform .2s; }
+.carte:hover { transform: translateY(-4px); }
+.carte a { color: var(--rouge); font-weight: 600; }
+.photo, .carte img { display: block; width: 100%; height: 180px; object-fit: cover; border-radius: 12px; }
+.photo.grande { height: 340px; }
+
+.formulaire { display: flex; flex-direction: column; gap: 12px; max-width: 500px; margin: auto; }
+.erreur { color: var(--rouge); margin: 0; }
