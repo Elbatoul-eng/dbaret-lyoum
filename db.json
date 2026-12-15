@@ -69,37 +69,93 @@
       "duree": 35
     },
     {
-  "id": "101", "nom": "Couscous aux légumes", "description": "Couscous végétarien aux légumes de saison.",
-  "categorie": "Déjeuner", "typeAlimentaire": "Végétarien",
-  "ingredients": ["couscous", "carottes", "courgettes", "pois chiches", "concentré de tomate"],
-  "image": "/images/couscous.jpg",
-  "etapes": ["Préparer la sauce aux légumes.", "Cuire le couscous à la vapeur.", "Arroser et servir."],
-  "cout": 10, "duree": 75
-},
-{
-  "id": "102", "nom": "Makrouna au poulet", "description": "Pâtes à la sauce tomate épicée.",
-  "categorie": "Dîner", "typeAlimentaire": "Normal",
-  "ingredients": ["pâtes", "poulet", "concentré de tomate", "ail", "harissa"],
-  "etapes": ["Faire revenir le poulet.", "Ajouter la sauce.", "Cuire les pâtes et mélanger."],
-  "image": "/images/makrouna.jpg",
-  "cout": 14, "duree": 45
-},
-{
-  "id": "103", "nom": "Chorba frik", "description": "Soupe au blé concassé.",
-  "categorie": "Entrée", "typeAlimentaire": "Normal",
-  "ingredients": ["frik", "viande", "concentré de tomate", "céleri", "oignon"],
-  "image": "/images/chorba.jpg",
-  "etapes": ["Faire revenir la viande.", "Ajouter l'eau et la tomate.", "Ajouter le frik et laisser cuire."],
-  "cout": 13, "duree": 60
-},
-{
-  "id": "104", "nom": "Masfouf", "description": "Couscous sucré aux fruits secs.",
-  "categorie": "Dessert", "typeAlimentaire": "Végétarien",
-  "ingredients": ["couscous", "sucre", "beurre", "raisins secs", "dattes"],
-  "image": "/images/masfouf.jpg",
-  "etapes": ["Cuire le couscous.", "Ajouter le beurre et le sucre.", "Décorer avec les fruits."],
-  "cout": 9, "duree": 40
-}
+      "id": "101",
+      "nom": "Couscous aux légumes",
+      "description": "Couscous végétarien aux légumes de saison.",
+      "categorie": "Déjeuner",
+      "typeAlimentaire": "Végétarien",
+      "ingredients": [
+        "couscous",
+        "carottes",
+        "courgettes",
+        "pois chiches",
+        "concentré de tomate"
+      ],
+      "image": "/images/couscous.jpg",
+      "etapes": [
+        "Préparer la sauce aux légumes.",
+        "Cuire le couscous à la vapeur.",
+        "Arroser et servir."
+      ],
+      "cout": 10,
+      "duree": 75
+    },
+    {
+      "id": "102",
+      "nom": "Makrouna au poulet",
+      "description": "Pâtes à la sauce tomate épicée.",
+      "categorie": "Dîner",
+      "typeAlimentaire": "Normal",
+      "ingredients": [
+        "pâtes",
+        "poulet",
+        "concentré de tomate",
+        "ail",
+        "harissa"
+      ],
+      "etapes": [
+        "Faire revenir le poulet.",
+        "Ajouter la sauce.",
+        "Cuire les pâtes et mélanger."
+      ],
+      "image": "/images/makrouna.jpg",
+      "cout": 14,
+      "duree": 45
+    },
+    {
+      "id": "103",
+      "nom": "Chorba frik",
+      "description": "Soupe au blé concassé.",
+      "categorie": "Entrée",
+      "typeAlimentaire": "Normal",
+      "ingredients": [
+        "frik",
+        "viande",
+        "concentré de tomate",
+        "céleri",
+        "oignon"
+      ],
+      "image": "/images/chorba.jpg",
+      "etapes": [
+        "Faire revenir la viande.",
+        "Ajouter l'eau et la tomate.",
+        "Ajouter le frik et laisser cuire."
+      ],
+      "cout": 13,
+      "duree": 60
+    },
+    {
+      "id": "104",
+      "nom": "Masfouf",
+      "description": "Couscous sucré aux fruits secs.",
+      "categorie": "Dessert",
+      "typeAlimentaire": "Végétarien",
+      "ingredients": [
+        "couscous",
+        "sucre",
+        "beurre",
+        "raisins secs",
+        "dattes"
+      ],
+      "image": "/images/masfouf.jpg",
+      "etapes": [
+        "Cuire le couscous.",
+        "Ajouter le beurre et le sucre.",
+        "Décorer avec les fruits."
+      ],
+      "cout": 9,
+      "duree": 40
+    }
   ],
   "users": [
     {
@@ -108,6 +164,6 @@
       "email": "test@esen.tn",
       "password": "1234"
     }
-  ]
-  
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

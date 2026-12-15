@@ -65,3 +65,8 @@ input, select, textarea { padding: 10px; border: 1px solid #ddcfc0; border-radiu
 .courses li { background: white; border-radius: 12px; padding: 10px 14px; box-shadow: 0 2px 8px #0000000d; }
 .courses input:checked + span { text-decoration: line-through; opacity: .5; }
 .promo { color: var(--rouge); font-size: .85rem; }
+.header a.logo, .header a.logo:hover { display: flex; align-items: center; gap: 10px; padding: 0; background: none; color: white; }
+.contenu { min-height: 70vh; }
+.pied { background: #2b5416; color: white; text-align: center; padding: 32px 20px; margin-top: 48px; }
+.pied h3 { margin: 0; }
+.haut { position: fixed; right: 20px; bottom: 20px; width: 50px; height: 50px; padding: 0; border-radius: 50%; font-size: 1.5rem; box-shadow: 0 6px 16px #0004; }
