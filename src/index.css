@@ -33,3 +33,35 @@ input, select, textarea { padding: 10px; border: 1px solid #ddcfc0; border-radiu
 
 .formulaire { display: flex; flex-direction: column; gap: 12px; max-width: 500px; margin: auto; }
 .erreur { color: var(--rouge); margin: 0; }
+:root { --rouge: #e8590c; --olive: #3f7d20; --creme: #fbfdf4; }
+.header { background: linear-gradient(90deg, #3f7d20, #7cb23a); }
+
+.banniere { position: relative; text-align: center; padding: 70px 24px; border-radius: 32px; background: linear-gradient(135deg, #e6f7c9, #fff3bf, #ffd8a8); }
+.banniere h1 { font-size: clamp(2.2rem, 6vw, 4rem); color: #2b5416; margin: 0; }
+.banniere em { color: var(--rouge); font-style: normal; display: block; }
+.banniere p { font-size: 1.15rem; }
+.banniere .actions { justify-content: center; }
+
+.flottant { position: absolute; font-size: 2.6rem; animation: flotter 4s ease-in-out infinite; }
+.flottant:nth-of-type(1) { top: 8%; left: 6%; }
+.flottant:nth-of-type(2) { top: 14%; right: 8%; animation-delay: 1s; }
+.flottant:nth-of-type(3) { bottom: 10%; left: 10%; animation-delay: 2s; }
+.flottant:nth-of-type(4) { bottom: 14%; right: 6%; animation-delay: .5s; }
+.flottant:nth-of-type(5) { top: 50%; left: 3%; animation-delay: 1.5s; }
+@keyframes flotter { 50% { transform: translateY(-18px) rotate(12deg); } }
+
+.galerie { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; margin: 32px 0 48px; }
+.galerie figure { margin: 0; text-align: center; font-weight: 700; transition: transform .25s; }
+.galerie figure:hover { transform: scale(1.06) rotate(-2deg); }
+.galerie img { width: 100%; height: 200px; object-fit: cover; border-radius: 24px; box-shadow: 0 10px 24px #0002; }
+
+.titre-centre { text-align: center; }
+.etape { text-align: center; }
+.icone { font-size: 2.8rem; }
+
+@media (prefers-reduced-motion: reduce) { .flottant { animation: none; } }
+.barre { width: 100%; height: 18px; accent-color: var(--olive); }
+.courses { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.courses li { background: white; border-radius: 12px; padding: 10px 14px; box-shadow: 0 2px 8px #0000000d; }
+.courses input:checked + span { text-decoration: line-through; opacity: .5; }
+.promo { color: var(--rouge); font-size: .85rem; }

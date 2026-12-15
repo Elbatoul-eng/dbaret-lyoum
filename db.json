@@ -108,6 +108,6 @@
       "email": "test@esen.tn",
       "password": "1234"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
+  
 }
