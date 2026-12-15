@@ -1,0 +1,81 @@
+{
+  "recettes": [
+    {
+      "id": "1",
+      "nom": "Lablabi",
+      "description": "Soupe de pois chiches au pain.",
+      "categorie": "Petit-déjeuner",
+      "typeAlimentaire": "Végétarien",
+      "image": "/images/lablabi.jpg",
+      "ingredients": [
+        "pois chiches",
+        "pain",
+        "ail",
+        "cumin",
+        "harissa",
+        "huile d'olive"
+      ],
+      "etapes": [
+        "Cuire les pois chiches.",
+        "Couper le pain dans un bol.",
+        "Verser le bouillon et assaisonner."
+      ],
+      "cout": 5,
+      "duree": 60
+    },
+    {
+      "id": "2",
+      "nom": "Ojja aux merguez",
+      "description": "Œufs pochés dans une sauce tomate épicée.",
+      "categorie": "Dîner",
+      "typeAlimentaire": "Normal",
+      "image": "/images/ojja.jpg",
+      "ingredients": [
+        "œufs",
+        "merguez",
+        "tomates",
+        "poivrons",
+        "ail",
+        "harissa"
+      ],
+      "etapes": [
+        "Faire revenir les merguez.",
+        "Ajouter les légumes.",
+        "Casser les œufs dans la sauce."
+      ],
+      "cout": 12,
+      "duree": 30
+    },
+    {
+      "id": "3",
+      "nom": "Salade mechouia",
+      "description": "Salade de légumes grillés.",
+      "categorie": "Entrée",
+      "typeAlimentaire": "Végétarien",
+      "image": "/images/mechouia.jpg",
+      "ingredients": [
+        "poivrons",
+        "tomates",
+        "oignon",
+        "ail",
+        "huile d'olive"
+      ],
+      "etapes": [
+        "Griller les légumes.",
+        "Peler et hacher.",
+        "Assaisonner."
+      ],
+      "cout": 6,
+      "duree": 35
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "nom": "Test",
+      "email": "test@esen.tn",
+      "password": "1234"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
